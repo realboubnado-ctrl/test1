@@ -1,0 +1,136 @@
+.groups-screen {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  padding-bottom: 90px;
+}
+
+.groups-header {
+  padding: 24px 20px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.groups-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.groups-header p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.groups-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.group-card-full {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.group-card-full:hover {
+  border-color: var(--accent-green);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 200, 83, 0.2);
+}
+
+.group-header-full {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.group-icon-full {
+  width: 56px;
+  height: 56px;
+  background: rgba(0, 200, 83, 0.1);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-green);
+}
+
+.group-info-full {
+  flex: 1;
+}
+
+.group-info-full h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.group-info-full p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.group-status-full {
+  color: var(--accent-green);
+}
+
+.group-details-full {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 16px;
+  background: var(--bg-secondary);
+  border-radius: 12px;
+}
+
+.detail-item-full {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detail-label-full {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.detail-value-full {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent-green);
+}
+
+.group-progress-full {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress-bar-full {
+  flex: 1;
+  height: 8px;
+  background: var(--bg-secondary);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill-full {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-green-dark), var(--accent-green));
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progress-text-full {
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}

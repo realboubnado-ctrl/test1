@@ -1,0 +1,144 @@
+.otp-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+}
+
+.otp-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.otp-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.shield-circle {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 24px;
+  background: var(--accent-green);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  animation: rotate 3s linear infinite;
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.otp-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.otp-header p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.phone-number {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--accent-green);
+  margin-top: 8px;
+}
+
+.otp-form {
+  background: var(--bg-card);
+  padding: 32px;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+}
+
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.otp-digit {
+  width: 60px;
+  height: 60px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+}
+
+.otp-digit:focus {
+  outline: none;
+  border-color: var(--accent-green);
+  background: rgba(0, 200, 83, 0.05);
+  transform: scale(1.05);
+}
+
+.otp-digit.error {
+  border-color: var(--danger);
+  animation: shake 0.5s;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+.error-message {
+  text-align: center;
+  color: var(--danger);
+  font-size: 14px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.hint-box {
+  background: rgba(0, 200, 83, 0.1);
+  border: 1px solid var(--accent-green);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.hint-box p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.hint-box strong {
+  color: var(--accent-green);
+  font-size: 18px;
+}
+
+.resend-btn {
+  width: 100%;
+  padding: 14px;
+  background: transparent;
+  color: var(--accent-green);
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid var(--accent-green);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.resend-btn:hover {
+  background: rgba(0, 200, 83, 0.1);
+}
